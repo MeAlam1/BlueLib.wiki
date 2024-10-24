@@ -1,9 +1,10 @@
+## Table of Contents
+
 ### [Home](https://github.com/MeAlam1/BlueLib/wiki)
 
-<select>
-  <option value="option1">Option 1</option>
-  <option value="option2">Option 2</option>
-  <option value="option3">Option 3</option>
-</select>
-
-### [1.21.x](https://github.com/MeAlam1/BlueLib/wiki/1.21.x)
+<details>
+<summary>1.21.x</summary>
+<ul>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/1.21.x">1.21.x</a></li>
+</ul>
+</details>
