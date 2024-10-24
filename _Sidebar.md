@@ -8,3 +8,4 @@
   <li><a href="https://github.com/MeAlam1/BlueLib/wiki/1.21.x">1.21.x</a></li>
 </ul>
 </details>
+⠀
