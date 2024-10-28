@@ -10,11 +10,40 @@
     <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Variant-Loader)">Getting Started</a></li>
 
   </ul>
+
+  <li>Logging</li>
+  <ul>
+    <li><a href="LINK">Getting Started</a></li>
+
+  </ul>
   
   <li>Utility Classes</li>
+
   <ul>
-    <li><a href="LINK">Math</a></li>
-    <li><a href="LINK">Math</a></li>
+    <li>Conversion</li>
+    <ul>
+      <li><a href="LINK">Case</a></li>
+      <li><a href="LINK">Math</a></li>
+    </ul>
+  </ul>
+
+  <ul>
+    <li>Math</li>
+    <ul>
+      <li><a href="LINK">Algebraic</a></li>
+      <li><a href="LINK">Geometric</a></li>
+      <li><a href="LINK">Matrix</a></li>
+      <li><a href="LINK">Random Generation</a></li>
+      <li><a href="LINK">Statistical</a></li>
+      <li><a href="LINK">Misc</a></li>
+    </ul>
+  </ul>
+
+  <ul>
+    <li>Minecraft</li>
+    <ul>
+      <li><a href="LINK">Chunk</a></li>
+    </ul>
   </ul>
 
 </ul>
