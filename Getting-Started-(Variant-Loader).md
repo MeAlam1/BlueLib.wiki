@@ -61,7 +61,8 @@ If you're unfamiliar with how to register events in Fabric, refer to the example
 <summary>Registering the ServerStarting Event</summary>
 
 ```java
-public static void registerEventListeners() {
+@Override
+public void onInitialize() {
     ServerLifecycleEvents.SERVER_STARTING.register(<FileName>::onServerStart); // Change <FileName> to the actual filename where onServerStart is located.
 }
 ```
