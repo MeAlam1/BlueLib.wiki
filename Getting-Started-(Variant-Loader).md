@@ -1,44 +1,47 @@
+---
+
 # Getting Started with the Variant Loader
 
 ## Introduction
 
-Welcome to the Variant Loader! This guide will help you understand how to register entity textures and utilize the loader effectively in your mods. The Variant Loader is designed to simplify the process of managing entity textures and custom `entityData` and/or parameters.
+Welcome to the Variant Loader! This guide will help you understand how to register entity textures and effectively utilize the loader in your mods. The Variant Loader simplifies the management of entity textures along with their associated `entityData` and parameters.
 
 ## Overview
 
-The Variant Loader allows you to register entity textures using the server sided `data` path, this will ensure that people can create datapacks/resourcepacks modifying the variants and its `entityData` and/or parameters
+The Variant Loader allows you to register entity textures using a server-side `data` path, enabling users to create datapacks and resource packs to modify variants, `entityData`, and parameters.
 
 ## Getting Started
 
 ### Registration of Entity Textures
 
-To begin using the Variant Loader, you need to register your json path. This can be accomplished by looping through all specified paths and load all entities at once. This method ensures that all textures are preloaded, reducing the likelihood of encountering missing textures during runtime. Here’s a basic example of how to implement this:
+To begin using the Variant Loader, you need to register your JSON path by looping through all specified paths and loading all entities at once. This approach ensures all textures are preloaded, minimizing the likelihood of encountering missing textures during runtime. Here’s a basic implementation:
 
 ```java
-    private static final String basePath = "variant/entity/"; // You may modify the basePath however you like
-    private static final List<String> entityNames = Arrays.asList("entityOne", "entityTwo"); // Add more when needed
+private static final String BASE_PATH = "variant/entity/"; // Modify the base path as needed
+private static final List<String> ENTITY_NAMES = Arrays.asList("entityOne", "entityTwo"); // Add more entities as needed
 
-    public static void LoadEntityVariants(MinecraftServer pServer) {
-        for (String entityName : entityNames) {
-            String folderPath = basePath + entityName;
-            ReloadEventHandler.registerEntityVariants(folderPath, pServer, <modid>, entityName); // dont forget to change <modid> to your modid
-        }
+public static void loadEntityVariants(MinecraftServer server) {
+    for (String entityName : ENTITY_NAMES) {
+        String folderPath = BASE_PATH + entityName;
+        ReloadEventHandler.registerEntityVariants(folderPath, server, "<modid>", entityName); // Replace <modid> with your mod ID
     }
+}
 ```
 
-the `LoadEntityVariants(MinecraftServer pServer)` should be called whenever you join a world.
+The `loadEntityVariants(MinecraftServer server)` method should be called whenever a player joins a world.
 
 <details>
 <summary>NeoForge</summary>
 
 ```java
-    private static MinecraftServer server;
-    @SubscribeEvent
-    public static void onServerStart(ServerStartingEvent pEvent) {
-        BlueLibConstants.SCHEDULER = new ScheduledThreadPoolExecutor(1);
-        server = pEvent.getServer();
-        ReloadHandler.LoadEntityVariants(server);
-    }
+private static MinecraftServer server;
+
+@SubscribeEvent
+public static void onServerStart(ServerStartingEvent event) {
+    BlueLibConstants.SCHEDULER = new ScheduledThreadPoolExecutor(1);
+    server = event.getServer();
+    <FileName>.loadEntityVariants(server); // Change <FileName> to the actual filename where loadEntityVariants is located.
+}
 ```
 
 </details>
@@ -47,12 +50,39 @@ the `LoadEntityVariants(MinecraftServer pServer)` should be called whenever you 
 <summary>Fabric</summary>
 
 ```java
-    private static MinecraftServer server;
-    public static void onServerStart(MinecraftServer pServer) {
-        BlueLibConstants.SCHEDULER = new ScheduledThreadPoolExecutor(1);
-        server = pServer;
-        ReloadHandler.LoadEntityVariants(server);
-    }
+private static MinecraftServer server;
+
+public static void onServerStart(MinecraftServer server) {
+    BlueLibConstants.SCHEDULER = new ScheduledThreadPoolExecutor(1);
+    this.server = server;
+    <FileName>.loadEntityVariants(server); // Change <FileName> to the actual filename where loadEntityVariants is located.
+}
+```
+
+If you're unfamiliar with how to register events in Fabric, refer to the example below; otherwise, you may skip this section.
+
+<details>
+<summary>Registering the ServerStarting Event</summary>
+
+```java
+public static void registerEventListeners() {
+    ServerLifecycleEvents.SERVER_STARTING.register(<FileName>::onServerStart); // Change <FileName> to the actual filename where onServerStart is located.
+}
 ```
 
 </details>
+
+</details>
+
+---
+
+### Key Points
+
+- Modify the `BASE_PATH` and `ENTITY_NAMES` constants as per your mod's requirements.
+- Always replace `<modid>` with your actual mod ID when calling the `registerEntityVariants` method.
+- Replace `<FileName>` with the actual filename where the respective methods are located.
+- Call the `loadEntityVariants` method when a player joins a world to ensure all textures are loaded properly.
+
+By following this guide, you'll be able to effectively register and manage entity textures in your Minecraft mod using the Variant Loader. Happy modding!
+
+---
