@@ -2,10 +2,6 @@
 
 # Getting Started with the Variant Loader
 
-## Introduction
-
-Welcome to the Variant Loader! This guide will help you understand how to register entity textures and effectively utilize the loader in your mods. The Variant Loader simplifies the management of entity textures along with their associated `entityData` and parameters.
-
 ## Overview
 
 The Variant Loader allows you to register entity textures using a server-side `data` path, enabling users to create datapacks and resource packs to modify variants, `entityData`, and parameters.
