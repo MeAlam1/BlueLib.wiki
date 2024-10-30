@@ -49,13 +49,13 @@ Below is a breakdown of the available methods and their functionality.
 6. **toTrainCase(String)**  
    Converts a given string to Train-Case.
    ```java
-   String train = CaseConverterUtils.toTrainCase("pascal_case_example");
+   String train = CaseConverterUtils.toTrainCase("PascalCaseExample");
    ```
 
 7. **toFlatcase(String)**  
    Converts a given string to flatcase, with all lowercase letters and no delimiters.
    ```java
-   String flat = CaseConverterUtils.toFlatcase("Pascal_Case_Example");
+   String flat = CaseConverterUtils.toFlatcase("PascalCaseExample");
    ```
 
 8. **toCobolCase(String)**  
