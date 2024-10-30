@@ -1,6 +1,6 @@
 ---
 
-# Getting Started with CaseConverterUtils
+# CaseConverterUtils
 
 ## Overview
 
