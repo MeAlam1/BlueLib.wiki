@@ -69,7 +69,7 @@ Below is a breakdown of the available methods and their functionality.
 - **Error Handling:** If an input format is unrecognized, the conversion will default to returning the input string and will log an error.
 - **Utility Design:** This class cannot be instantiated, as it contains a private constructor and only static methods.
 
-By integrating `CaseConverterUtils`, you can streamline naming convention transformations, maintain consistent style, and improve the readability of your mod.
+By using `CaseConverterUtils`, you can streamline naming convention transformations, maintain consistent style, and improve the readability of your mod.
 
 ---
 
