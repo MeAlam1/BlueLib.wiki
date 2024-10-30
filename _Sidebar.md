@@ -23,7 +23,7 @@
     <li>Conversion</li>
     <ul>
       <li><a href="https://github.com/MeAlam1/BlueLib/wiki/CaseConverterUtils">Case</a></li>
-      <li><a href="LINK">Math</a></li>
+      <li><a href="https://github.com/MeAlam1/BlueLib/wiki/MathConverterUtils">Math</a></li>
     </ul>
   </ul>
 
