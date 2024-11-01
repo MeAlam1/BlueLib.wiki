@@ -55,6 +55,8 @@ public class EntityOne extends PathfinderMob implements IVariantEntity {
 * Make sure to replace "normal" with the base entity texture you wish to return if the code does not function as expected.  
 * Remember to rename the class and update the variable to match the name of your entity.
 
+### After creating the entity class, you also need to return the texture path in the model or renderer class.
+
 <details>
 <summary>Geckolib</summary>
 
