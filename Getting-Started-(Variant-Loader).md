@@ -1,3 +1,4 @@
+<h4 align="center"><em>This library has been designed with Geckolib in mind; therefore, using Geckolib is recommended.</em></h4>
 ---
 
 # Getting Started with the Variant Loader
