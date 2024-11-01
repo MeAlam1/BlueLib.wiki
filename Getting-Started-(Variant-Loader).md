@@ -13,7 +13,7 @@ The Variant Loader allows you to register entity textures using a server-side `d
 To begin using the Variant Loader, you need to register your JSON path by looping through all specified paths and loading all entities at once. This approach ensures all textures are preloaded, minimizing the likelihood of encountering missing textures during runtime. Here’s a basic implementation:
 
 ```java
-private static final String BASE_PATH = "variant/entity/"; // Modify the base path as needed
+private static final String BASE_PATH = "variant/entity/";
 private static final List<String> ENTITY_NAMES = Arrays.asList("entityOne", "entityTwo"); // Add more entities as needed
 
 public static void loadEntityVariants(MinecraftServer server) {
