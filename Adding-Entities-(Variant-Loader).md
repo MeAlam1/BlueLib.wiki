@@ -60,7 +60,7 @@ public class EntityOne extends PathfinderMob implements IVariantEntity {
 <details>
 <summary>Geckolib</summary>
 
-In the Model Class of your entity.
+***In the Model Class of your entity.***
 
 ```java
 @Override
@@ -74,7 +74,7 @@ public ResourceLocation getTextureResource(<YourEntityClassName> pObject) {
 <details>
 <summary>No Library</summary>
 
-In the Renderer Class of your entity.
+***In the Renderer Class of your entity.***
 
 <details>
 <summary>Fabric</summary>
