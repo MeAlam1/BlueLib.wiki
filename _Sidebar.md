@@ -34,7 +34,7 @@
       <li><a href="https://github.com/MeAlam1/BlueLib/wiki/GeometricUtils">Geometric</a></li>
       <li><a href="https://github.com/MeAlam1/BlueLib/wiki/MatrixUtils">Matrix</a></li>
       <li><a href="https://github.com/MeAlam1/BlueLib/wiki/RandomGenUtils">Random Generation</a></li>
-      <li><a href="LINK">Statistical</a></li>
+      <li><a href="https://github.com/MeAlam1/BlueLib/wiki/StatisticalUtils">Statistical</a></li>
       <li><a href="LINK">Misc</a></li>
     </ul>
   </ul>
