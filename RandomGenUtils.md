@@ -43,4 +43,6 @@ The `RandomGenUtils` class in the `software.bluelib.utils.math` package provides
 - **Error Handling:** If an invalid parameter is provided (e.g., negative lengths or minimum values greater than maximum values), the method throws an appropriate exception and logs an error message.
 - **Utility Design:** This class cannot be instantiated, as it contains a private constructor and only static methods.
 
+By using `RandomGenUtils`, you can easily incorporate randomness into your applications, enhancing gameplay dynamics or generating unique identifiers without the need for complex logic or external libraries.
+
 ---
