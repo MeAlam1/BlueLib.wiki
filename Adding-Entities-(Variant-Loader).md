@@ -74,12 +74,29 @@ public ResourceLocation getTextureResource(<YourEntityClassName> pObject) {
 
 In the Renderer Class of your entity.
 
+<details>
+<summary>Fabric</summary>
+
 ```java
 @Override
 public Identifier getTexture(<YourEntityClassName> pObject) {
     return new Identifier(<modid>, "textures/entity/ + pObject.entityName + "/" + pObject.getVariantName() + ".png");
 }
 ```
+
+</details>
+
+<details>
+<summary>NeoForge</summary>
+
+```java
+@Override
+public ResourceLocation getTextureResource(<YourEntityClassName> pObject) {
+   return pObject.getTextureLocation(<modid>, "textures/entity/" + pObject.entityName + "/" + pObject.getVariantName() + ".png");
+}
+```
+
+</details>
 
 </details>
 
