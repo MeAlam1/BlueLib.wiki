@@ -42,7 +42,7 @@
   <ul>
     <li>Minecraft</li>
     <ul>
-      <li><a href="LINK">Chunk</a></li>
+      <li><a href="https://github.com/MeAlam1/BlueLib/wiki/ChunkUtils">Chunk</a></li>
     </ul>
   </ul>
 
