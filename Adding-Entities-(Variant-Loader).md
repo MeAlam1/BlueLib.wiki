@@ -5,13 +5,19 @@
 # Adding Entities
 ## Overview
 ### Steps
-- **Register Your Entity:** Follow the instructions outlined in the [Getting Started](https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Variant-Loader)#registration-of-entity-textures) section to register your entity. This step is crucial for ensuring that your entity is recognized by the Variant Loader.
-- **Create Your Entity Class:** Develop the class for your entity. This class will define the behavior and properties of your entity within the game.
-- **Add Resource Files:** Place your resource files in the appropriate directories:
-  - **Textures:** Add your texture files to the `assets/<modid>/textures/entity/` folder.
-  - **JSON Files:** Place your JSON configuration files in the `data/<modid>/variant/entity/` directory.
-  - For a detailed example of how to structure these files, refer to the example provided [here](https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Variant-Loader)#resource-structure).
-  - *Note: If you are familiar with resource management in Minecraft, you may modify the resource paths to fit your preferences. Just ensure that your modifications are consistent and correctly referenced in your code.*
+
+1. **Register Your Entity:**
+   - Follow the instructions outlined in the [Getting Started](https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Variant-Loader)#registration-of-entity-textures) section to register your entity with the Variant Loader.
+
+2. **Create Your Entity Class:**
+   -  Develop the class for your entity. This class will define the behavior and properties of your entity within the game.
+
+3. **Add Resource Files:**
+   - Place your resource files in the appropriate directories:
+      - **Textures:** Add your texture files to the `assets/<modid>/textures/entity/` folder.
+      - **JSON Files:** Place your JSON configuration files in the `data/<modid>/variant/entity/` directory.
+      - For a detailed example of how to structure these files, refer to the example provided [here](https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Variant-Loader)#resource-structure).
+      - *Note: If you are familiar with resource management in Minecraft, you may modify the resource paths to fit your preferences. Just ensure that your modifications are consistent and correctly referenced in your code.*
 
 ## Getting Started
 
