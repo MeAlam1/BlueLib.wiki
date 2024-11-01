@@ -26,9 +26,9 @@ To successfully add a new entity to the Variant Loader, you need to implement th
 Here’s an example of how to implement an entity class named ExampleEntity:
 
 ```java
-public class ExampleEntity extends PathfinderMob implements IVariantEntity {
+public class EntityOne extends PathfinderMob implements IVariantEntity {
 
-    protected final String entityName = "dragon";
+    protected final String entityName = "entityOne";
 
     public DragonEntity(EntityType<? extends PathfinderMob> pEntityType, Level pLevel) {
         super(pEntityType, pLevel);
@@ -51,6 +51,9 @@ public class ExampleEntity extends PathfinderMob implements IVariantEntity {
     }
 }
 ```
+
+* Make sure to replace "normal" with the base entity texture you wish to return if the code does not function as expected.  
+* Remember to rename the class and update the variable to match the name of your entity.
 
 <details>
 <summary>Geckolib</summary>
@@ -84,8 +87,6 @@ public Identifier getTexture(<YourEntityClassName> pObject) {
 
 ### Key Points
 * **Consistency is Key:** Make sure that all references to your entity name and variant names are consistent across your class and resource files.
-* **Dynamic Variants:** Implementing a robust system for handling entity variants enhances gameplay by allowing for diverse appearances and behaviors.
-* **Testing Your Entity:** After adding your entity, thoroughly test it in-game to ensure that all resources are loading correctly and that the variant system functions as intended.
 
 By following these guidelines, you can successfully add entities to the Variant Loader, enriching your mod with unique creatures and characters. For further information and advanced customization options, refer to the official [Discord](https://discord.gg/WMpmqMbJsH).
 
