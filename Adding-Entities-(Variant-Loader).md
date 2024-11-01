@@ -1,3 +1,5 @@
+<h4 align="center"><em>This library has been designed with Geckolib in mind; therefore, using Geckolib is recommended.</em></h4>
+
 ---
 
 # Adding Entities
