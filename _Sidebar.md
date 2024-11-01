@@ -10,6 +10,7 @@
     <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Variant-Loader)">Getting Started</a></li>
     <li><a href="LINK">Adding Entities</a></li>
     <li><a href="LINK">Adding Variants</a></li>
+    <li><a href="LINK">Custom Parameters</a></li>
   </ul>
 
   <li>Logging</li>
