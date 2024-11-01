@@ -31,7 +31,7 @@
     <li>Math</li>
     <ul>
       <li><a href="https://github.com/MeAlam1/BlueLib/wiki/AlgebraicUtils">Algebraic</a></li>
-      <li><a href="LINK">Geometric</a></li>
+      <li><a href="https://github.com/MeAlam1/BlueLib/wiki/GeometricUtils">Geometric</a></li>
       <li><a href="LINK">Matrix</a></li>
       <li><a href="LINK">Random Generation</a></li>
       <li><a href="LINK">Statistical</a></li>
