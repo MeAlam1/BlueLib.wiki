@@ -71,6 +71,36 @@ public void onInitialize() {
 
 </details>
 
+## Example
+
+### Resource Structure
+
+When using the Variant Loader, your mod's resource structure should be organized to ensure that textures and JSON files are easily accessible and correctly linked. Below is an example of how your resource directory would be structured using the example code above.
+
+```markdown
+src/
+└── main/
+    └── resources/
+        ├── assets/
+        |   └── <modid>/
+        |       └── textures/
+        |           └── entity/
+        |               ├── entityOne/
+        |               │   └── texture.png
+        |               └── entityTwo/
+        |                   └── texture.png
+        └── data/
+            └── <modid>/
+                └── variant/
+                    └── entity/
+                        ├── entityOne/
+                        │   ├── JSONOne.json
+                        │   └── JSONTwo.json
+                        └── entityTwo/
+                            ├── JSONOne.json
+                            └── JSONTwo.json
+```
+
 ---
 
 ### Key Points
