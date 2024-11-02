@@ -40,4 +40,7 @@ TBA
 
 Currently, BlueLib does not have a central package for MultiLoader support. To use BlueLib in a MultiLoader environment, add either the **NeoForge** or **Fabric** package to your common package dependencies, depending on the primary platform you are developing for. 
 
+## API Documentation
+For detailed information on implementing the library and utilizing its features, please refer to our [API Documentation](https://mealam1.github.io/BlueLib/).
+
 --- 
