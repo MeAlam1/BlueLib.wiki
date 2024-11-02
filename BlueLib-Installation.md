@@ -38,7 +38,13 @@ TBA
 
 ## MultiLoader Configuration
 
-Currently, BlueLib does not have a central package for MultiLoader support. To use BlueLib in a MultiLoader environment, add either the **NeoForge** or **Fabric** package to your common package dependencies, depending on the primary platform you are developing for. 
+### Minecraft 1.20
+BlueLib does not include a unified package for MultiLoader support. To use BlueLib in a MultiLoader setup, add the **NeoForge** or **Fabric** package to your common dependencies based on your primary development platform.
+
+### Minecraft 1.21
+BlueLib’s functionality is fully contained in the Common Package, making it simpler to integrate. 
+* You can use the [common dependency](https://www.curseforge.com/minecraft/mc-mods/bluelib-common/files/all?page=1&pageSize=50) 
+* You can use the [platform-specific dependency](https://www.curseforge.com/minecraft/mc-mods/bluelib/files/all?page=1&pageSize=50).
 
 ## API Documentation
 For detailed information on implementing the library and utilizing its features, please refer to our [API Documentation](https://mealam1.github.io/BlueLib/).
