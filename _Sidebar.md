@@ -15,8 +15,8 @@
 
   <li>Logging</li>
   <ul>
-    <li><a href="LINK">Getting Started</a></li>
-
+    <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Logging)">Getting Started</a></li>
+    <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Custom-Levels-(Logging)">Custom Levels</a></li>
   </ul>
   
   <li>Utility Classes</li>
