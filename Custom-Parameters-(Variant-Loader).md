@@ -27,6 +27,8 @@ Custom parameters allow you to specify additional data for each entity variant w
 
 The following code snippet demonstrates how to register custom parameters for a variant using `ParameterUtils.ParameterBuilder`. This utility helps you define various types of data you wish to associate with each entity variant.
 
+> **Note:** It’s essential to register custom parameters before accessing them. We recommend placing the `ParameterBuilder` immediately after randomizing the entity's Variant within the `finalizeSpawn` method, but feel free to adjust this based on your preferences.
+
 #### Example Parameters
 
 ```java
