@@ -48,6 +48,8 @@ BaseLogger.log(BaseLogLevel.INFO, "Application started successfully.");
 BaseLogger.log(BaseLogLevel.ERROR, "An error occurred during processing.", new RuntimeException("Sample Exception"));
 ```
 
+> **Note:** To ensure logging is enabled as early as possible, invoke `BaseLogger.setLoggingEnabled(true);` within the constructor of the mod.
+
 ---
 
 ### Key Points
