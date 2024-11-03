@@ -125,6 +125,6 @@ BaseLogger.log(BaseLogLevel.INFO, "Array values: " + Arrays.toString(arrayParam)
 * **Expandability:** This approach makes it easier to expand the parameters as needed, depending on the requirements of your mod or application.
 
 
-For further information and advanced customization options, refer to the official [Discord community](https://discord.gg/WMpmqMbJsH) where you can seek help, share experiences, and learn from other developers.
+For further information and advanced customization options, refer to the official [Discord community](https://discord.gg/WMpmqMbJsH) where you can seek help, share experiences, and learn from other developers. You may also refer to our [API Documentation](https://mealam1.github.io/BlueLib/).
 
 --- 
