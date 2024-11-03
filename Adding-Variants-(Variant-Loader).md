@@ -61,12 +61,20 @@ Here is an example of how to structure your JSON configuration file:
 - Ensure you replace `"entityOneTexture"` with the actual texture file name located in your `assets/` folder.
 - Replace `entityOne` with the name of the entity you are defining.
 
+## Modifying the `variantName`
+
+A Developer is able to modify the JSON Configuration input called `variantName` if they prefer to do so.
+
+You can call the method `setVariantParameter(String)` from the `software.bluelib.entity.variant.variantParameter` package.
+
+> **Note:** Changing the variant parameter name ensures that you need to modify it in every JSON Configuration file that you have previously made.
+
 ### Key Points
 
 - Each variant entry within the JSON array should have a unique `variantName` that corresponds to the texture files you have created.
 - The structure of your JSON files must adhere to proper JSON formatting to avoid errors during loading.
 - Organizing your variants logically will help in managing them efficiently, especially as the number of entities grows.
 
-For further information and advanced customization options, refer to the official [Discord community](https://discord.gg/WMpmqMbJsH) where you can seek help, share experiences, and learn from other developers.
+For further information and advanced customization options, refer to the official [Discord community](https://discord.gg/WMpmqMbJsH) where you can seek help, share experiences, and learn from other developers. You may also refer to our [API Documentation](https://mealam1.github.io/BlueLib/).
 
 --- 
