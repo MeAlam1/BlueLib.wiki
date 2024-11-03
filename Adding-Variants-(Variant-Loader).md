@@ -63,11 +63,11 @@ Here is an example of how to structure your JSON configuration file:
 
 ## Modifying the `variantName`
 
-A Developer is able to modify the JSON Configuration input called `variantName` if they prefer to do so.
+Developers can customize the JSON configuration input named `variantName` to align with their preferred naming conventions.
 
-You can call the method `setVariantParameter(String)` from the `software.bluelib.entity.variant.variantParameter` package.
+To modify this parameter, call the method `setVariantParameter(String)` from the `software.bluelib.entity.variant.variantParameter` package. This method allows you to redefine the parameter name used across your variant configurations.
 
-> **Note:** Changing the variant parameter name ensures that you need to modify it in every JSON Configuration file that you have previously made.
+> **Note:** If you change the `variantName` parameter, you must update it consistently in all previously created JSON configuration files to ensure compatibility with the Variant Loader.
 
 ### Key Points
 
