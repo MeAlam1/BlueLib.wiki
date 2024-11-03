@@ -35,11 +35,28 @@ To add a new custom log level in your project:
    BaseLogger.log(CustomLogLevel.CUSTOM, "This is a custom log message.");
    ```
 
-3. **Custom Level Values**: Ensure that your custom levels are assigned distinct integer values to prevent conflicts with existing log levels in `BaseLogLevel`. For example, if using BlueLib, `SUCCESS` and `BLUELIB` are already set to `Level.INFO.intValue() + 50`, so avoid reusing that value.
+3. **Assigning Colors**: If you want to assign a specific ANSI color to your custom log level, implement the `software.bluelib.interfaces.logging.ILogColorProvider` interface and override the `getColor` method. This enables you to customize the appearance of log messages with custom colors.
+
+   ```java
+   public class CustomColorProvider implements ILogColorProvider {
+       @Override
+       public String getColor(Level pLevel) {
+           if (pLevel.equals(CustomLogLevel.CUSTOM)) {
+               return "\u001B[32m"; // Example ANSI color code for green
+           }
+           return "\u001B[0m"; // Default color
+       }
+   }
+   ```
+
+   > **Note**: If `ILogColorProvider` is not implemented, logs will display in the default color `\u001B[0m`.
+
+4. **Custom Level Values**: Ensure that your custom levels are assigned distinct integer values to prevent conflicts with existing log levels in `BaseLogLevel`. For example, if using BlueLib, `SUCCESS` and `BLUELIB` are already set to `Level.INFO.intValue() + 50`, so avoid reusing that value.
 
 ### Key Points
 
 - **Custom Logging Levels**: Extend logging levels to categorize specific log types, allowing better differentiation and filtering.
+- **Color Configuration**: Use `ILogColorProvider` to assign custom ANSI colors for each log level for added visual clarity.
 - **Reserved Levels**: `BLUELIB` is designed specifically for BlueLib library logs and is not recommended for mod usage.
 - **Flexible Configuration**: You can create as many custom levels as needed by extending `BaseLogLevel`, assigning unique names and priority values for clarity.
 
