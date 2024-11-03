@@ -15,7 +15,7 @@
 3. **Add Resource Files:**
    - Place your resource files in the appropriate directories:
       - **Textures:** Add your texture files to the `assets/<modid>/textures/entity/` folder.
-      - **JSON Files:** Place your JSON configuration files in the `data/<modid>/variant/entity/` directory, refer to the example provided [here](https://github.com/MeAlam1/BlueLib/wiki/Adding-Variants-(Variant-Loader)#getting-started)
+      - **JSON Files:** Place your JSON configuration files in the `data/<modid>/variant/entity/` directory, refer to the example provided [here](https://github.com/MeAlam1/BlueLib/wiki/Adding-Variants-(Variant-Loader)#getting-started).
       - For a detailed example of how to structure these files, refer to the example provided [here](https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Variant-Loader)#resource-structure).
       - *Note: If you are familiar with resource management in Minecraft, you may modify the resource paths to fit your preferences. Just ensure that your modifications are consistent and correctly referenced in your code.*
 
@@ -31,7 +31,7 @@ To successfully add a new entity to the Variant Loader, you need to implement th
 
 ### Example
 
-Here’s an example of how to implement an entity class named ExampleEntity:
+Here’s an example of how to implement an entity class named EntityOne:
 
 ```java
 public class EntityOne extends PathfinderMob implements IVariantEntity {
