@@ -115,6 +115,6 @@ public ResourceLocation getTextureResource(<YourEntityClassName> pObject) {
 ### Key Points
 * **Consistency is Key:** Make sure that all references to your entity name and variant names are consistent across your class and resource files.
 
-By following these guidelines, you can successfully add entities to the Variant Loader, enriching your mod with unique creatures and characters. For further information and advanced customization options, refer to the official [Discord](https://discord.gg/WMpmqMbJsH).
+By following these guidelines, you can successfully add entities to the Variant Loader, enriching your mod with unique creatures and characters. For further information and advanced customization options, refer to the official [Discord](https://discord.gg/WMpmqMbJsH) or to our [API Documentation](https://mealam1.github.io/BlueLib/).
 
 ---
