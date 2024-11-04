@@ -49,7 +49,13 @@ public class EntityOne extends PathfinderMob implements IVariantEntity {
     public String getVariantName() {
         return ((IVariantAccessor) this).getEntityVariantName();
     }
+}
+```
 
+<details>
+<summary>1.21.3+</summary>
+
+```java
     @Override
     public SpawnGroupData finalizeSpawn(@NotNull ServerLevelAccessor pLevel, @NotNull DifficultyInstance pDifficulty, @NotNull EntitySpawnReason pReason, @Nullable SpawnGroupData pSpawnData) {
         if (getVariantName() == null || getVariantName().isEmpty()) {
@@ -57,8 +63,24 @@ public class EntityOne extends PathfinderMob implements IVariantEntity {
         }
         return super.finalizeSpawn(pLevel, pDifficulty, pReason, pSpawnData);
     }
-}
 ```
+
+</details>
+
+<details>
+<summary>Pre 1.21.3</summary>
+
+```java
+    @Override
+    public SpawnGroupData finalizeSpawn(@NotNull ServerLevelAccessor pLevel, @NotNull DifficultyInstance pDifficulty, @NotNull MobSpawnType pReason, @Nullable SpawnGroupData pSpawnData, @Nullable CompoundTag pSpawnTag) {
+        if (getVariantName() == null || getVariantName().isEmpty()) {
+            setVariantName(getRandomVariant(getEntityVariants(entityName), "normal"));
+        }
+        return super.finalizeSpawn(pLevel, pDifficulty, pReason, pSpawnData, pSpawnTag);
+    }
+```
+
+</details>
 
 * Make sure to replace "normal" with the base entity texture you wish to return if the code does not function as expected.  
 * Remember to rename the class and update the variable to match the name of your entity.
