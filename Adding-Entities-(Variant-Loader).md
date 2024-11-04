@@ -51,11 +51,11 @@ public class EntityOne extends PathfinderMob implements IVariantEntity {
     }
 
     @Override
-    public void onAddedToLevel() {
+public SpawnGroupData finalizeSpawn(@NotNull ServerLevelAccessor pLevel, @NotNull DifficultyInstance pDifficulty, @NotNull EntitySpawnReason pReason, @Nullable SpawnGroupData pSpawnData) {
         if (getVariantName() == null || getVariantName().isEmpty()) {
             setVariantName(getRandomVariant(getEntityVariants(entityName), "normal"));
         }
-        return super.onAddedToLevel();
+        return super.finalizeSpawn(pLevel, pDifficulty, pReason, pSpawnData);
     }
 }
 ```
