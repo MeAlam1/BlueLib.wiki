@@ -3,6 +3,13 @@
    <img src="https://github.com/user-attachments/assets/285b840a-ba0b-4240-99f3-7130de23c448" alt="Main-Banner"/>
 </div>
 
+<p align="center">
+   <!-- Curseforge-->
+   <a href="https://www.curseforge.com/minecraft/mc-mods/bluelib"><img src="http://cf.way2muchnoise.eu/1083303.svg" alt="CF"></a>&nbsp;
+   <!-- Modrinth-->
+   <a href="https://modrinth.com/mod/bluelib"><img src="https://img.shields.io/modrinth/dt/bluelib?logo=modrinth&label=&suffix=%20&style=flat&color=242629&labelColor=5ca424&logoColor=1c1c1c" alt="Modrinth"></a>&nbsp;
+</p>  
+
 <!-- Discord Link -->
 <p align="center">
   <a href="https://discord.gg/WMpmqMbJsH"><img src="https://img.shields.io/discord/1272923738895286457?color=blue&label=Discord&logo=Discord&logoColor=blue&style=for-the-badge" alt="Discord"/></a>
