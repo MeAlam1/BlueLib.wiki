@@ -19,8 +19,6 @@ As of version **1.1.0**, the following Markdown elements are supported:
 - ~~Strikethrough~~: `~~text~~`  
 - <ins>Underline</ins>: `__text__`  
 
-> **Note**: Currently, the Markdown prefix/suffix syntax is not customizable. However, this feature is planned for future updates.  
-
 ## Disabling Markdown  
 
 Markdown can be toggled either globally or for individual elements:  
