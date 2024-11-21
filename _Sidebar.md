@@ -21,7 +21,9 @@
 
   <li>Markdown</li>
   <ul>
-    <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Markdown)">Getting Started</a></li>  </ul>
+    <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Markdown)">Getting Started</a></li> 
+    <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Custom-Prefix-Suffix-(Markdown)">Custom Prefix & Suffix</a></li> 
+  </ul>
   
   <li>Utility Classes</li>
 
