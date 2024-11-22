@@ -23,65 +23,16 @@
 
 Custom parameters allow you to specify additional data for each entity variant within your JSON configuration file. These parameters can include various data types (e.g., strings, integers, booleans, arrays) to enrich your entity’s configuration.
 
-### Registering Custom Parameters
-
-The following code snippet demonstrates how to register custom parameters for a variant using `ParameterUtils.ParameterBuilder`. This utility helps you define various types of data you wish to associate with each entity variant.
-
-> **Note:** This method is the same as the one in [Getting Started](https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Variant-Loader)#registration-of-entity-textures) and will override the `ENTITY_NAMES` so that can be removed.
-
-#### Example Parameters
-
-```java
-    private static final Map<String, List<String>> entityVariants = Map.of(
-            "entityOne", List.of("variantOne", "variantTwo", "variantThree", "variantFour"),
-            "entityTwo", List.of("variantOne", "variantTwo")
-    );
-
-    public static void LoadEntityVariants(MinecraftServer pServer) {
-        for (Map.Entry<String, List<String>> entry : entityVariants.entrySet()) {
-            String entityName = entry.getKey();
-            List<String> variants = entry.getValue();
-
-            String folderPath = basePath + entityName;
-            ReloadEventHandler.registerEntityVariants(folderPath, pServer, MOD_ID, entityName);
-
-            for (String variantName : variants) {
-                ParameterUtils.ParameterBuilder.forVariant(entityName, variantName)
-                        .withParameter("customParameter")
-                        .withParameter("int")
-                        .withParameter("bool")
-                        .withParameter("array")
-                        .connect();
-            }
-        }
-    }
-```
-
-Here’s a breakdown of each line in the example:
-
-* **forVariant(entityName, variantName):** Initializes the parameter builder for a specific variant.
-   * **entityName:** The name of the entity for which the variant is being defined.
-   * **variantName:** The name of the specific variant for which you’re adding parameters.
-* **withParameter("parameterName"):** Adds a custom parameter of the any type.
-   * Replace "parameterName" with the parameter name, it automatically recognises if its a String, Int, Bool, Array or Else.
-* **connect():** Finalizes and applies the parameter configuration.
-    * You can add as many parameters as needed, each representing a specific attribute or behavior of the variant.
-
-### Key Points:
-   * **Dynamic Entity and Variant Support:** expand the map to handle an unlimited number of entities and variants.
-   * **Flexible Parameters:** Add as many parameters as needed with withParameter().
-
 ### Expanding JSON Configuration Files
 
-After defining custom parameters, you can update your JSON configuration files to include these values. Each entity variant can now hold custom data values associated with your defined parameters.
+You can update your JSON configuration files to define custom parameters. Each entity variant can now hold custom data values.
 
 #### Example Configuration
 
 ```json
 {
-  "entityOne": [
+  "variantOne": [
     {
-      "variantName": "entityOneTextureOne",
       "string": "customValue1",
       "int": 1,
       "bool": true,
@@ -95,9 +46,8 @@ After defining custom parameters, you can update your JSON configuration files t
 }
 ```
 
-* **entityOne:** Refers to the entity name.
-* **variantName:** Specifies the name of the variant within this entity.
-* **string, int, bool, array:** These fields correspond to the parameters you defined in ParameterBuilder. Each entry under entityOne provides values for these parameters, allowing for customized behaviors or properties.
+* **variantOne:** Refers to the variant name.
+* **string, int, bool, array:** These fields correspond to the parameters. Each entry under entityOne provides values for these parameters, allowing for customized behaviors or properties.
 
 > **Note:** Due to JSON limitations, all values are stored as strings, and arrays are represented as comma-separated strings. Parsing is recommended to convert them back to their original types when used.
 
@@ -109,7 +59,7 @@ After defining custom parameters, you can update your JSON configuration files t
 Since all values in the JSON configuration are stored as strings, you can check for each parameter using an .equals:
 
 ```java
-if (Objects.equals(ParameterUtils.getParameter(this.getVariantName(), "bool"), "true")) {
+if (Objects.equals(ParameterUtils.getCustomParameterForVariant(entityName,this.getVariantName(), "bool"), "true")) {
     BaseLogger.log(BaseLogLevel.INFO, "The Boolean in the Custom Parameter of this Variant is true!");
 }
 ```
@@ -126,10 +76,10 @@ Here’s an example showing how to parse parameters from strings to their respec
 String variantName = this.getVariantName();
 
 // Retrieve parameters
-String stringParam = ParameterUtils.getParameter(variantName, "string");
-int intParam = Integer.parseInt(ParameterUtils.getParameter(variantName, "int"));
-boolean boolParam = Boolean.parseBoolean(ParameterUtils.getParameter(variantName, "bool"));
-String[] arrayParam = ParameterUtils.getParameter(variantName, "array").split(",");
+String stringParam = ParameterUtils.getCustomParameterForVariant(entityName, variantName, "string");
+int intParam = Integer.parseInt(ParameterUtils.getCustomParameterForVariant(entityName, variantName, "int"));
+boolean boolParam = Boolean.parseBoolean(ParameterUtils.getCustomParameterForVariant(entityName, variantName, "bool"));
+String[] arrayParam = ParameterUtils.getCustomParameterForVariant(entityName, variantName, "array").split(",");
 
 // Example usage
 if (boolParam) {
