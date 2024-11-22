@@ -10,7 +10,7 @@
     <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Variant-Loader)">Getting Started</a></li>
     <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Adding-Entities-(Variant-Loader)">Adding Entities</a></li>
     <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Adding-Variants-(Variant-Loader)">Adding Variants</a></li>
-    <!-- <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Custom-Parameters-(Variant-Loader)">Custom Parameters</a></li> -->
+    <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Custom-Parameters-(Variant-Loader)">Custom Parameters</a></li>
   </ul>
 
   <li>Logging</li>
