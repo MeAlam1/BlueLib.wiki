@@ -27,18 +27,34 @@ Custom parameters allow you to specify additional data for each entity variant w
 
 The following code snippet demonstrates how to register custom parameters for a variant using `ParameterUtils.ParameterBuilder`. This utility helps you define various types of data you wish to associate with each entity variant.
 
-> **Note:** It’s essential to register custom parameters before accessing them. We recommend placing the `ParameterBuilder` immediately after randomizing the entity's Variant within the `finalizeSpawn` method, but feel free to adjust this based on your preferences.
+> **Note:** This method is the same as the one in [Getting Started](https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Variant-Loader)#registration-of-entity-textures) and will override the `ENTITY_NAMES` so that can be removed.
 
 #### Example Parameters
 
 ```java
-ParameterUtils.ParameterBuilder.forVariant(entityName, this.getVariantName())
-        .withParameter("string")
-        .withParameter("int")
-        .withParameter("bool")
-        .withParameter("array")
-        .withParameter("somethingRandom")
-        .connect();
+    private static final Map<String, List<String>> entityVariants = Map.of(
+            "entityOne", List.of("variantOne", "variantTwo", "variantThree", "variantFour"),
+            "entityTwo", List.of("variantOne", "variantTwo")
+    );
+
+    public static void LoadEntityVariants(MinecraftServer pServer) {
+        for (Map.Entry<String, List<String>> entry : entityVariants.entrySet()) {
+            String entityName = entry.getKey();
+            List<String> variants = entry.getValue();
+
+            String folderPath = basePath + entityName;
+            ReloadEventHandler.registerEntityVariants(folderPath, pServer, MOD_ID, entityName);
+
+            for (String variantName : variants) {
+                ParameterUtils.ParameterBuilder.forVariant(entityName, variantName)
+                        .withParameter("customParameter")
+                        .withParameter("int")
+                        .withParameter("bool")
+                        .withParameter("array")
+                        .connect();
+            }
+        }
+    }
 ```
 
 Here’s a breakdown of each line in the example:
@@ -50,6 +66,10 @@ Here’s a breakdown of each line in the example:
    * Replace "parameterName" with the parameter name, it automatically recognises if its a String, Int, Bool, Array or Else.
 * **connect():** Finalizes and applies the parameter configuration.
     * You can add as many parameters as needed, each representing a specific attribute or behavior of the variant.
+
+* Key Points:
+   * **Dynamic Entity and Variant Support:** expand the map to handle an unlimited number of entities and variants.
+   * **Flexible Parameters:** Add as many parameters as needed with withParameter().
 
 ### Expanding JSON Configuration Files
 
