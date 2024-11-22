@@ -67,7 +67,7 @@ Here’s a breakdown of each line in the example:
 * **connect():** Finalizes and applies the parameter configuration.
     * You can add as many parameters as needed, each representing a specific attribute or behavior of the variant.
 
-* Key Points:
+### Key Points:
    * **Dynamic Entity and Variant Support:** expand the map to handle an unlimited number of entities and variants.
    * **Flexible Parameters:** Add as many parameters as needed with withParameter().
 
