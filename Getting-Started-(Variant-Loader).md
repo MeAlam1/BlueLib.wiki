@@ -96,11 +96,11 @@ src/
                 └── variant/
                     └── entity/
                         ├── entityOne/
-                        │   ├── JSONOne.json
-                        │   └── JSONTwo.json
+                        │   ├── VariantOne.json
+                        │   └── VariantTwo.json
                         └── entityTwo/
-                            ├── JSONOne.json
-                            └── JSONTwo.json
+                            ├── VariantOne.json
+                            └── VariantTwo.json
 ```
 
 ---
