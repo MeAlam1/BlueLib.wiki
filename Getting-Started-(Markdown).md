@@ -34,7 +34,8 @@ To show `**text**` as plain text in chat instead of rendering it as **text**, wr
 ```  
 This will display the exact string `**text**` in chat.  
 
-Similarly, to escape other elements:  
+Similarly, to escape each element:
+- For **bold**: `\**text**`    
 - For *italic*: `\*text*`  
 - For ~~strikethrough~~: `\~~text~~`  
 - For <ins>underline</ins>: `\__text__`  
