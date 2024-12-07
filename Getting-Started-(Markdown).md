@@ -4,7 +4,7 @@
 
 ## Overview  
 
-The `MarkdownParser` in **BlueLib** introduces support for Markdown formatting in Minecraft, allowing for enhanced text styling options such as **bold**, *italic*, ~~strikethrough~~, and <ins>underline</ins>. By default, Markdown support is enabled, providing modders and users a seamless way to integrate formatted text into their Minecraft mods or experiences.  
+The `MarkdownParser` in **BlueLib** introduces support for Markdown formatting in Minecraft, allowing for enhanced text styling options such as **bold**, *italic*, ~~strikethrough~~, <ins>underline</ins> and [hyperlink](https://github.com/MeAlam1/BlueLib/wiki). By default, Markdown support is enabled, providing modders and users a seamless way to integrate formatted text into their Minecraft mods or experiences.  
 
 This feature ensures flexibility with options to disable Markdown entirely, disable specific elements, or even escape Markdown formatting in specific instances using a **backslash (`\`)**.  
 
@@ -18,6 +18,7 @@ As of the most recent version, the following Markdown elements are supported:
 - *Italic*: `*text*`  
 - ~~Strikethrough~~: `~~text~~`  
 - <ins>Underline</ins>: `__text__`  
+- [hyperlink](https://github.com/MeAlam1/BlueLib/wiki): `[text](link)`
 
 ---
 
@@ -37,6 +38,7 @@ Similarly, to escape other elements:
 - For *italic*: `\*text*`  
 - For ~~strikethrough~~: `\~~text~~`  
 - For <ins>underline</ins>: `\__text__`  
+- For [hyperlink](https://github.com/MeAlam1/BlueLib/wiki): `\[text](link)`
 
 ---
 
@@ -59,6 +61,7 @@ MarkdownParser.disableMarkdownFor.Bold();
 MarkdownParser.disableMarkdownFor.Italic();
 MarkdownParser.disableMarkdownFor.Underline();
 MarkdownParser.disableMarkdownFor.Strikethrough();
+MarkdownParser.disableMarkdownFor.Hyperlink();
 ```  
 
 You can also combine these for greater control. For example, to disable both **bold** and *italic*, use:  
