@@ -4,9 +4,11 @@
 
 ## Overview  
 
-The `MarkdownParser` in **BlueLib** introduces support for Markdown formatting in Minecraft, allowing for enhanced text styling options such as **bold**, *italic*, ~~strikethrough~~, <ins>underline</ins> and [hyperlink](https://github.com/MeAlam1/BlueLib/wiki). By default, Markdown support is enabled, providing modders and users a seamless way to integrate formatted text into their Minecraft mods or experiences.  
+The `MarkdownParser` in **BlueLib** introduces support for Markdown formatting in Minecraft, allowing for enhanced text styling options such as **bold**, *italic*, ~~strikethrough~~, <ins>underline</ins>, [hyperlink](https://github.com/MeAlam1/BlueLib/wiki) and spoiler. By default, Markdown support is enabled, providing modders and users a seamless way to integrate formatted text into their Minecraft mods or experiences.  
 
 This feature ensures flexibility with options to disable Markdown entirely, disable specific elements, or even escape Markdown formatting in specific instances using a **backslash (`\`)**.  
+
+> Due to github not supporting spoilers, we are unable to showcase it here in the documentation. But in Minecraft, using the Spoiler Markdown, the text will get obfuscated using Minecraft Obfuscated system.
 
 ## Features  
 
@@ -19,6 +21,7 @@ As of the most recent version, the following Markdown elements are supported:
 - ~~Strikethrough~~: `~~text~~`  
 - <ins>Underline</ins>: `__text__`  
 - [hyperlink](https://github.com/MeAlam1/BlueLib/wiki): `[text](link)`
+- spoiler: `||spoiler||`
 
 ---
 
@@ -40,6 +43,7 @@ Similarly, to escape each element:
 - For ~~strikethrough~~: `\~~text~~`  
 - For <ins>underline</ins>: `\__text__`  
 - For [hyperlink](https://github.com/MeAlam1/BlueLib/wiki): `\[text](link)`
+- For spoiler: `\||text||`  
 
 ---
 
@@ -63,6 +67,7 @@ MarkdownParser.disableMarkdownFor.Italic();
 MarkdownParser.disableMarkdownFor.Underline();
 MarkdownParser.disableMarkdownFor.Strikethrough();
 MarkdownParser.disableMarkdownFor.Hyperlink();
+MarkdownParser.disableMarkdownFor.Spoiler();
 ```  
 
 You can also combine these for greater control. For example, to disable both **bold** and *italic*, use:  
@@ -78,7 +83,6 @@ MarkdownParser.disableMarkdownFor.Bold().Italic();
 - **Flexible Controls**: Enable or disable Markdown globally or on a per-element basis.  
 - **Escape Markdown**: Use a backslash (`\`) to prevent Markdown formatting on specific text.  
  
-
 ---
 
 **Note**: The `MarkdownParser` is designed specifically for Minecraft chat use, enhancing the way text appears during gameplay. It’s a perfect fit for creating immersive and visually appealing chat interactions within the game.  
