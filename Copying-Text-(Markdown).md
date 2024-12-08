@@ -30,7 +30,11 @@ Imagine you have a message with both a hyperlink and some plain text, like so:
 Click here to visit our [website](https://example.com) or copy the text.
 ```
 
-If you click on the link, it will open the website. However, if you click on the text, "Click here to visit our \[website](https://example.com) or copy the text." will be copied. Not "Click here to visit our [website](https://example.com) or copy the text."
+If you click on the link, it will open the website. However,
+* **Will be Copied**
+   * "Click here to visit our \[website](https://example.com) or copy the text." 
+* **Will *not* be Copied**
+   * "Click here to visit our website or copy the text."
 
 ---
 
