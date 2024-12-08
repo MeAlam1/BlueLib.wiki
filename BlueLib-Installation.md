@@ -20,7 +20,9 @@ Adding **BlueLib** to your Minecraft mod is straightforward. Follow the steps be
 <summary>NeoForge</summary>
 
 ```gradle
-TBA
+dependencies {
+	implementation "curse.maven:bluelib-1083303:CURSEFORGE_FILE_ID"
+}
 ```
 
 </details>
@@ -29,7 +31,9 @@ TBA
 <summary>Fabric</summary>
 
 ```gradle
-TBA
+dependencies {
+	implementation "curse.maven:bluelib-1083303:CURSEFORGE_FILE_ID"
+}
 ```
 
 </details>
