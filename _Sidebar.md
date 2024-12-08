@@ -23,6 +23,7 @@
   <ul>
     <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Markdown)">Getting Started</a></li> 
     <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Custom-Prefix-Suffix-(Markdown)">Custom Prefix & Suffix</a></li> 
+    <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Copying-Text-(Markdown)">Copying Text</a></li> 
   </ul>
   
   <li>Utility Classes</li>
