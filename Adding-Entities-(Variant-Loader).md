@@ -38,7 +38,7 @@ public class EntityOne extends PathfinderMob implements IVariantEntity {
 
     protected final String entityName = "entityOne";
 
-    public DragonEntity(EntityType<? extends PathfinderMob> pEntityType, Level pLevel) {
+    public EntityOne(EntityType<? extends PathfinderMob> pEntityType, Level pLevel) {
         super(pEntityType, pLevel);
     }
 
