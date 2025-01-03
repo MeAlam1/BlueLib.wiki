@@ -36,6 +36,7 @@ private static MinecraftServer server;
 
 @SubscribeEvent
 public static void onServerStart(ServerStartingEvent event) {
+    server = event.getServer();
     <FileName>.loadEntityVariants(server); // Change <FileName> to the actual filename where loadEntityVariants is located.
 }
 ```
@@ -49,6 +50,7 @@ public static void onServerStart(ServerStartingEvent event) {
 private static MinecraftServer server;
 
 public static void onServerStart(MinecraftServer server) {
+    server = event.getServer();
     <FileName>.loadEntityVariants(server); // Change <FileName> to the actual filename where loadEntityVariants is located.
 }
 ```
