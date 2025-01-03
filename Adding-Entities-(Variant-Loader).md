@@ -36,7 +36,7 @@ Here’s an example of how to implement an entity class named EntityOne:
 ```java
 public class EntityOne extends PathfinderMob implements IVariantEntity {
 
-    protected final String entityName = "entityOne";
+    public final String entityName = "entityOne";
 
     public EntityOne(EntityType<? extends PathfinderMob> pEntityType, Level pLevel) {
         super(pEntityType, pLevel);
