@@ -36,8 +36,6 @@ private static MinecraftServer server;
 
 @SubscribeEvent
 public static void onServerStart(ServerStartingEvent event) {
-    BlueLibConstants.SCHEDULER = new ScheduledThreadPoolExecutor(1);
-    server = event.getServer();
     <FileName>.loadEntityVariants(server); // Change <FileName> to the actual filename where loadEntityVariants is located.
 }
 ```
@@ -51,8 +49,6 @@ public static void onServerStart(ServerStartingEvent event) {
 private static MinecraftServer server;
 
 public static void onServerStart(MinecraftServer server) {
-    BlueLibConstants.SCHEDULER = new ScheduledThreadPoolExecutor(1);
-    this.server = server;
     <FileName>.loadEntityVariants(server); // Change <FileName> to the actual filename where loadEntityVariants is located.
 }
 ```
