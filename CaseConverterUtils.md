@@ -4,7 +4,7 @@
 
 ## Overview
 
-The `CaseConverterUtils` class in the `software.bluelib.utils.conversion` package provides an efficient way to convert strings between a variety of naming conventions. This utility supports transformations to and from `camelCase`, `PascalCase`, `snake_case`, `kebab-case`, `UPPER_SNAKE_CASE`, `Train-Case`, `flatcase`, and `COBOL-CASE`. It is designed to facilitate consistent naming conventions throughout your mod.
+The `CaseConverterUtils` class in the `software.bluelib.utils.conversion` package provides an efficient way to convert strings between a variety of naming conventions. This utility supports transformations to and from `camelCase`, `PascalCase`, `snake_case`, `kebab-case`, `UPPER_SNAKE_CASE`, `Train-Case`, `flatcase`, and `COBOL-CASE`. It is designed to give you consistent naming conventions throughout your mod.
 
 ## Getting Started
 
@@ -68,8 +68,5 @@ Below is a breakdown of the available methods and their functionality.
 
 - **Error Handling:** If an input format is unrecognized, the conversion will default to returning the input string and will log an error.
 - **Utility Design:** This class cannot be instantiated, as it contains a private constructor and only static methods.
-
-By using `CaseConverterUtils`, you can streamline naming convention transformations, maintain consistent style, and improve the readability of your mod.
-
 ---
 
