@@ -85,6 +85,4 @@ The `GeometricUtils` class in the `software.bluelib.utils.math` package provides
 - **Error Handling:** If an input is invalid (e.g., a negative radius), the method throws an appropriate exception and logs an error message.
 - **Utility Design:** This class cannot be instantiated, as it contains a private constructor and only static methods.
 
-By using `GeometricUtils`, you can efficiently perform various geometric calculations and improve the consistency of your mathematical code across your project.
-
 ---
