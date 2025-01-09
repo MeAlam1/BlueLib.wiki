@@ -4,7 +4,7 @@
 
 ## Overview
 
-The `MathConverterUtils` class in the `software.bluelib.utils.conversion` package provides a set of methods for converting common units and handling date formats. This utility supports conversions such as inches to centimeters, Celsius to Fahrenheit, and string to date, enabling consistency and ease of use when working with measurements and date representations.
+The `MathConverterUtils` class in the `software.bluelib.utils.conversion` package provides a set of methods for converting common units and handling date formats. This utility supports conversions such as inches to centimeters, Celsius to Fahrenheit, and string to date, enabling ease of use when working with measurements and date representations.
 
 ## Key Methods
 
@@ -60,7 +60,5 @@ The `MathConverterUtils` class in the `software.bluelib.utils.conversion` packag
 
 - **Error Handling:** Conversion errors are logged with `BaseLogger` at the `ERROR` level. For instance, if a date string cannot be parsed, an error log is generated.
 - **Utility Design:** This class cannot be instantiated, as it contains a private constructor and only static methods.
-
-The `MathConverterUtils` class makes unit and date conversions easier, allowing you to seamlessly integrate conversions within your mod.
 
 ---
