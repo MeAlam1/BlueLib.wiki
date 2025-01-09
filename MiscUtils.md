@@ -37,6 +37,4 @@ The `MiscUtils` class in the `software.bluelib.utils.math` package provides util
 - **Error Handling:** If an input is invalid (e.g., an invalid hex color code), the method throws an appropriate exception and logs an error message.
 - **Utility Design:** This class cannot be instantiated, as it contains a private constructor and only static methods.
 
-By using `MiscUtils`, you can streamline common operations and improve the consistency of your utility methods across your mod.
-
 ---
