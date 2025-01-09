@@ -38,6 +38,4 @@ The `AlgebraicUtils` class in the `software.bluelib.utils.math` package provides
 - **Error Handling:** If an input is invalid (e.g., a negative integer for factorial), the method throws an appropriate exception and logs an error message.
 - **Utility Design:** This class cannot be instantiated, as it contains a private constructor and only static methods.
 
-By using `AlgebraicUtils`, you can streamline complex mathematical calculations and improve the consistency of your mathematical code across your mod.
-
 ---
