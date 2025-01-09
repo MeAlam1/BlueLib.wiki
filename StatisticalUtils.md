@@ -55,6 +55,4 @@ The `StatisticalUtils` class in the `software.bluelib.utils.math` package provid
 - **Error Handling:** If an input is invalid (e.g. empty array), the method throws an appropriate exception and logs an error message.
 - **Utility Design:** This class cannot be instantiated, as it includes a private constructor and only static methods.
 
-By using `StatisticalUtils`, you can streamline statistical calculations and improve the reliability of your statistical analysis across your mod or application.
-
 ---
