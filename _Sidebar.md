@@ -25,6 +25,13 @@
     <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Custom-Prefix-Suffix-(Markdown)">Custom Prefix & Suffix</a></li> 
     <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Copying-Text-(Markdown)">Copying Text</a></li> 
   </ul>
+
+  <li>Interfaces</li>
+  <ul>
+    <li><a href="https://github.com/MeAlam1/BlueLib/wiki/IFlyingEntity-(Interfaces)">IFlyingEntity</a></li> 
+    <li><a href="https://github.com/MeAlam1/BlueLib/wiki/ISwimmingEntity-(Interfaces)">ISwimmingEntity</a></li> 
+    <li><a href="https://github.com/MeAlam1/BlueLib/wiki/ITamableEntity-(Interfaces)">ITamableEntity</a></li> 
+  </ul>
   
   <li>Utility Classes</li>
 
