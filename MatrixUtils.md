@@ -42,6 +42,4 @@ The `MatrixUtils` class in the `software.bluelib.utils.math` package provides va
 - **Error Handling:** If the matrix dimensions are incompatible with the operation (e.g., not 2x2 for determinant calculation or inversion), the method throws an appropriate exception and logs an error message.
 - **Utility Design:** This class cannot be instantiated, as it contains a private constructor and only static methods.
 
-By using `MatrixUtils`, you can easily perform essential matrix operations such as multiplication, transposition, determinant calculation, and inversion, streamlining mathematical computations in your mod.
-
 ---
