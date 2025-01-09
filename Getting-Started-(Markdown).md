@@ -4,7 +4,7 @@
 
 ## Overview  
 
-The `MarkdownParser` in **BlueLib** introduces support for Markdown formatting in Minecraft, allowing for enhanced text styling options such as **bold**, *italic*, ~~strikethrough~~, <ins>underline</ins>, [hyperlink](https://github.com/MeAlam1/BlueLib/wiki) and spoiler. By default, Markdown support is enabled, providing modders and users a seamless way to integrate formatted text into their Minecraft mods or experiences.  
+The `MarkdownParser` in **BlueLib** introduces support for Markdown formatting in Minecraft, allowing for enhanced text styling options such as **bold**, *italic*, ~~strikethrough~~, <ins>underline</ins>, [hyperlink](https://github.com/MeAlam1/BlueLib/wiki), spoiler, color and gradiants. By default, Markdown support is enabled, providing modders and users a seamless way to integrate formatted text into their Minecraft mods or experiences.  
 
 This feature ensures flexibility with options to disable Markdown entirely, disable specific elements, or even escape Markdown formatting in specific instances using a **backslash (`\`)**.  
 
@@ -21,7 +21,9 @@ As of the most recent version, the following Markdown elements are supported:
 - ~~Strikethrough~~: `~~text~~`  
 - <ins>Underline</ins>: `__text__`  
 - [hyperlink](https://github.com/MeAlam1/BlueLib/wiki): `[text](link)`
-- spoiler: `||spoiler||`
+- ||spoiler||: `||text||`
+- -#123456-(text): `-#color-(text)`
+- -#123456,#654321,#987654-(text): `-#color1,#color2,#color3-(text)` (Extendable)
 
 ---
 
@@ -43,7 +45,9 @@ Similarly, to escape each element:
 - For ~~strikethrough~~: `\~~text~~`  
 - For <ins>underline</ins>: `\__text__`  
 - For [hyperlink](https://github.com/MeAlam1/BlueLib/wiki): `\[text](link)`
-- For spoiler: `\||text||`  
+- ||spoiler||: `\||text||`
+- -#123456-(text): `\-#color-(text)`
+- -#123456,#654321,#987654-(text): `\-#color1,#color2,#color3-(text)`
 
 ---
 
@@ -68,6 +72,7 @@ MarkdownParser.disableMarkdownFor.Underline();
 MarkdownParser.disableMarkdownFor.Strikethrough();
 MarkdownParser.disableMarkdownFor.Hyperlink();
 MarkdownParser.disableMarkdownFor.Spoiler();
+MarkdownParser.disableMarkdownFor.Color(); // Disables Gradiants and Color at the same time, since they use the same parser.
 ```  
 
 You can also combine these for greater control. For example, to disable both **bold** and *italic*, use:  
