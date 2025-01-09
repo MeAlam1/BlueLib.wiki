@@ -55,6 +55,4 @@ The `ChunkUtils` class in the `software.bluelib.utils.minecraft` package provide
 - **Error Handling:** Each method logs an error message if an exception occurs, providing helpful context for debugging.
 - **Utility Design:** This class cannot be instantiated, as it contains a private constructor and only static methods.
 
-By using `ChunkUtils`, you can efficiently manage and retrieve information about Minecraft chunks, improving the overall functionality of your mod.
-
 ---
