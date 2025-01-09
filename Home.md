@@ -17,27 +17,14 @@
 
 <p align="center">
    <!-- License -->
-    <a href="https://github.com/MeAlam1/BlueLib" target="_blank"><img src="https://img.shields.io/github/license/MeAlam1/BlueLib?style=for-the-badge" alt="BlueLib Licence" /></a>&nbsp;
+   <a href="https://github.com/MeAlam1/BlueLib" target="_blank"><img src="https://img.shields.io/github/license/MeAlam1/BlueLib?style=for-the-badge" alt="BlueLib Licence" /></a>&nbsp;
    <!-- Releases -->
-    <a href="https://github.com/MeAlam1/BlueLib/pkgs/container/permify" target="_blank"><img src="https://img.shields.io/github/v/release/MeAlam1/BlueLib?include_prereleases&style=for-the-badge" alt="BlueLib Release" /></a>&nbsp;
+   <a href="https://github.com/MeAlam1/BlueLib/pkgs/container/permify" target="_blank"><img src="https://img.shields.io/github/v/release/MeAlam1/BlueLib?include_prereleases&style=for-the-badge" alt="BlueLib Release" /></a>&nbsp;
    <!-- Commits -->
-    <a href="https://img.shields.io/github/commit-activity/m/MeAlam1/BlueLib?style=for-the-badge" target="_blank"><img src="https://img.shields.io/github/commit-activity/m/MeAlam1/BlueLib?style=for-the-badge" alt="BlueLib Commit Activity" /></a>&nbsp;
-</p>  
+   <a href="https://img.shields.io/github/commit-activity/m/MeAlam1/BlueLib?style=for-the-badge" target="_blank"><img src="https://img.shields.io/github/commit-activity/m/MeAlam1/BlueLib?style=for-the-badge" alt="BlueLib Commit Activity" /></a>&nbsp;
+</p>
 
 <h2 align="center">BlueLib is an all-round Minecraft modding library that uses datapack-driven features, giving you complete freedom over mod development and simple compatibility with addons, resource packs, and datapacks!</h2>
-
-<div align="center">
-  <details open>
-  <summary><h1>Features</h1></summary>
-  <ul>
-     <li>Datapack-Driven Variant Loader</li>
-     <li>Customizable and Extendable Logging System</li>
-     <li>10+ Utility Classes for tasks ranging from data conversion to complex mathematical operations, including Minecraft chunk calculations</li>     
-     <li>Markdown Chat Support</li>
-  </ul>
-  </details>
-</div>
-
 
 <!-- Version Banner -->
 <div align="center">
