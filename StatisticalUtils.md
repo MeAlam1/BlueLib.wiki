@@ -4,7 +4,7 @@
 
 ## Overview
 
-The `StatisticalUtils` class in the `software.bluelib.utils.math` package provides methods for performing various statistical calculations on arrays of double values. This utility class enables the calculation of key statistical metrics, including mean, median, mode, standard deviation, variance, range, and the coefficient of variation.
+The `StatisticalUtils` class provides methods for performing various statistical calculations on arrays of double values. This utility class enables the calculation of key statistical metrics, including mean, median, mode, standard deviation, variance, range, and the coefficient of variation.
 
 ### Key Methods
 
