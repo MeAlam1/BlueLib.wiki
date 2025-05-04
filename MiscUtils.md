@@ -4,7 +4,7 @@
 
 ## Overview
 
-The `MiscUtils` class in the `software.bluelib.utils.math` package provides utility methods for various common operations. This utility class includes methods for validating email addresses, converting strings to integers with default values, calculating Levenshtein distance, and converting hexadecimal color codes to RGB values.
+The `MiscUtils` class provides utility methods for various common operations. This utility class includes methods for validating email addresses, converting strings to integers with default values, calculating Levenshtein distance, and converting hexadecimal color codes to RGB values.
 
 ### Key Methods
 
