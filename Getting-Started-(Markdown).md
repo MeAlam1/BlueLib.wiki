@@ -54,31 +54,7 @@ Similarly, to escape each element:
 ## Disabling Markdown  
 
 Markdown can be toggled either globally or for individual elements:  
-
-### Disabling Markdown Globally  
-
-To disable Markdown entirely, use:  
-```java
-MarkdownParser.disableMarkdown();
-```  
-
-### Disabling Specific Markdown Elements  
-
-To disable specific Markdown elements, use the following methods:  
-```java
-MarkdownParser.disableMarkdownFor.Bold();
-MarkdownParser.disableMarkdownFor.Italic();
-MarkdownParser.disableMarkdownFor.Underline();
-MarkdownParser.disableMarkdownFor.Strikethrough();
-MarkdownParser.disableMarkdownFor.Hyperlink();
-MarkdownParser.disableMarkdownFor.Spoiler();
-MarkdownParser.disableMarkdownFor.Color(); // Disables Gradiants and Color at the same time, since they use the same parser.
-```  
-
-You can also combine these for greater control. For example, to disable both **bold** and *italic*, use:  
-```java
-MarkdownParser.disableMarkdownFor.Bold().Italic();
-```  
+Everything is handled through a Server Sided Config!
 
 ---
 
