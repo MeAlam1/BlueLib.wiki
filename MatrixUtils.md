@@ -4,7 +4,7 @@
 
 ## Overview
 
-The `MatrixUtils` class in the `software.bluelib.utils.math` package provides various utility methods for matrix operations, including matrix multiplication, transposition, determinant calculation, and inversion.
+The `MatrixUtils` class provides various utility methods for matrix operations, including matrix multiplication, transposition, determinant calculation, and inversion.
 
 ### Key Methods
 
