@@ -4,7 +4,7 @@
 
 ## Overview
 
-The `GeometricUtils` class in the `software.bluelib.utils.math` package provides utility methods for various geometric calculations. This utility class includes methods to compute distances, areas, volumes, and perimeters for basic geometric shapes such as circles, rectangles, triangles, and more.
+The `GeometricUtils` class provides utility methods for various geometric calculations. This utility class includes methods to compute distances, areas, volumes, and perimeters for basic geometric shapes such as circles, rectangles, triangles, and more.
 
 ### Key Methods
 
