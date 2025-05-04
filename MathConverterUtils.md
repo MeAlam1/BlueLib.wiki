@@ -4,7 +4,7 @@
 
 ## Overview
 
-The `MathConverterUtils` class in the `software.bluelib.utils.conversion` package provides a set of methods for converting common units and handling date formats. This utility supports conversions such as inches to centimeters, Celsius to Fahrenheit, and string to date, enabling ease of use when working with measurements and date representations.
+The `MathConverterUtils` class provides a set of methods for converting common units and handling date formats. This utility supports conversions such as inches to centimeters, Celsius to Fahrenheit, and string to date, enabling ease of use when working with measurements and date representations.
 
 ## Key Methods
 
