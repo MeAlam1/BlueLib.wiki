@@ -4,7 +4,7 @@
 
 ## Overview
 
-The `ChunkUtils` class in the `software.bluelib.utils.minecraft` package provides methods for interacting with Minecraft chunks. This utility class allows you to retrieve biome information, tile entity data, and count the number of blocks in a chunk.
+The `ChunkUtils` class provides methods for interacting with Minecraft chunks. This utility class allows you to retrieve biome information, tile entity data, and count the number of blocks in a chunk.
 
 ### Key Methods
 
