@@ -64,4 +64,4 @@ To add a new custom log level in your project:
 
 This setup offers a robust and customizable logging system for BlueLib, providing clarity and consistency across both library and mod development contexts.
 
-For further information and advanced customization options, refer to the official [Discord community](https://discord.gg/WMpmqMbJsH) where you can seek help, share experiences, and learn from other developers. You may also refer to our [API Documentation](https://mealam1.github.io/BlueLib/).
+For further information and advanced customization options, refer to the official [Discord community](https://discord.gg/WMpmqMbJsH) where you can seek help, share experiences, and learn from other developers.
