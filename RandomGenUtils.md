@@ -4,7 +4,7 @@
 
 ## Overview
 
-The `RandomGenUtils` class in the `software.bluelib.utils.math` package provides methods to generate random values of various types. These methods include generating random integers, doubles, booleans, and alphanumeric strings, allowing flexible specification of range or length for the generated values.
+The `RandomGenUtils` class provides methods to generate random values of various types. These methods include generating random integers, doubles, booleans, and alphanumeric strings, allowing flexible specification of range or length for the generated values.
 
 ### Key Methods
 
