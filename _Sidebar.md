@@ -14,6 +14,7 @@
 </ul>
 </details>
 
+<details>
 <summary>Events</summary>
 <ul>
   <li><a href="https://github.com/MeAlam1/BlueLib/wiki/AllVariantsLoadedEvent">All Variants Loaded</a></li>
