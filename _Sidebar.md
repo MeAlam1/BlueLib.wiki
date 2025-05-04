@@ -14,6 +14,15 @@
 </ul>
 </details>
 
+<summary>Events</summary>
+<ul>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/AllVariantsLoadedEvent">All Variants Loaded</a></li>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/VariantLoadedEvent">Variant Loaded</a></li>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/AllModsLoadedEvent">All Mods Loaded</a></li>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/ModLoadedEvent">Mod Loaded</a></li>
+</ul>
+</details>
+
 <details>
 <summary>Logging</summary>
 <ul>
@@ -26,17 +35,7 @@
 <summary>Markdown</summary>
 <ul>
   <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Markdown)">Getting Started</a></li>
-  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Custom-Prefix-Suffix-(Markdown)">Custom Prefix & Suffix</a></li>
   <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Copying-Text-(Markdown)">Copying Text</a></li>
-</ul>
-</details>
-
-<details>
-<summary>Interfaces</summary>
-<ul>
-  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/IFlyingEntity-(Interfaces)">IFlyingEntity</a></li>
-  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/ISwimmingEntity-(Interfaces)">ISwimmingEntity</a></li>
-  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/ITamableEntity-(Interfaces)">ITamableEntity</a></li>
 </ul>
 </details>
 
@@ -46,6 +45,7 @@
   <li>Conversion</li>
   <ul>
     <li><a href="https://github.com/MeAlam1/BlueLib/wiki/CaseConverterUtils">Case</a></li>
+    <li><a href="https://github.com/MeAlam1/BlueLib/wiki/ColorConverterUtils">Color</a></li>
     <li><a href="https://github.com/MeAlam1/BlueLib/wiki/MathConverterUtils">Math</a></li>
   </ul>
   <li>Math</li>
@@ -60,6 +60,10 @@
   <li>Minecraft</li>
   <ul>
     <li><a href="https://github.com/MeAlam1/BlueLib/wiki/ChunkUtils">Chunk</a></li>
+  </ul>
+  <li>Schedular</li>
+  <ul>
+    <li><a href="https://github.com/MeAlam1/BlueLib/wiki/DelayedSchedular">Delayed Schedular</a></li>
   </ul>
 </ul>
 </details>
