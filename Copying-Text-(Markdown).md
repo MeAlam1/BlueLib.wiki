@@ -47,6 +47,6 @@ If you click on the link, it will open the website. However,
 
 **Note**: Ensure that the text you want to copy doesn't conflict with other interactive elements like hyperlinks, as they will take precedence when clicked.
 
-For more information or to provide feedback, join our [Discord community](https://discord.gg/WMpmqMbJsH) or refer to the [API Documentation](https://mealam1.github.io/BlueLib/).
+For more information or to provide feedback, join our [Discord community](https://discord.gg/WMpmqMbJsH).
 
 ---
