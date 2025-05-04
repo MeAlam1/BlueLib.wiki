@@ -4,7 +4,7 @@
 
 ## Overview
 
-The `AlgebraicUtils` class in the `software.bluelib.utils.math` package provides a variety of methods for algebraic and combinatorial calculations. This utility class includes methods to solve quadratic equations, calculate factorials, compute the greatest common divisor, and generate power sets.
+The `AlgebraicUtils` class provides a variety of methods for algebraic and combinatorial calculations. This utility class includes methods to solve quadratic equations, calculate factorials, compute the greatest common divisor, and generate power sets.
 
 ### Key Methods
 
