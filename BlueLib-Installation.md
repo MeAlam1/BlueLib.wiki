@@ -46,7 +46,4 @@ BlueLib’s functionality is fully contained in the Common Package, making it si
 * You can use the [common dependency](https://www.curseforge.com/minecraft/mc-mods/bluelib-common/files/all?page=1&pageSize=50) 
 * You can use the [platform-specific dependency](https://www.curseforge.com/minecraft/mc-mods/bluelib/files/all?page=1&pageSize=50).
 
-## API Documentation
-For detailed information on implementing the library and utilizing its features, please refer to our [API Documentation](https://mealam1.github.io/BlueLib/).
-
 --- 
