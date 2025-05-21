@@ -53,43 +53,13 @@ You can update your JSON configuration files to define custom parameters. Each e
 
 ## Using the Custom Parameters
 
-<details>
-<summary>Without Parsing</summary>
-
 Since all values in the JSON configuration are stored as strings, you can check for each parameter using an .equals:
 
 ```java
-if (Objects.equals(ParameterUtils.getCustomParameterForVariant(entityName,this.getVariantName(), "bool"), "true")) {
-    BaseLogger.log(BaseLogLevel.INFO, "The Boolean in the Custom Parameter of this Variant is true!");
+if (Objects.equals(ParameterUtils.getParameterDataForVariant(entityName,this.getVariantName(), "bool"), "true")) {
+    BaseLogger.log(BaseLogLevel.INFO, Component.literal("The Boolean in the Custom Parameter of this Variant is true!"));
 }
 ```
-
-</details>
-
-<details>
-<summary>With Parsing</summary>
-
-Since all values in the JSON configuration are stored as strings, you may want to convert each parameter to its intended type within your code.
-Here’s an example showing how to parse parameters from strings to their respective data types:
-
-```java
-String variantName = this.getVariantName();
-
-// Retrieve parameters
-String stringParam = ParameterUtils.getCustomParameterForVariant(entityName, variantName, "string");
-int intParam = Integer.parseInt(ParameterUtils.getCustomParameterForVariant(entityName, variantName, "int"));
-boolean boolParam = Boolean.parseBoolean(ParameterUtils.getCustomParameterForVariant(entityName, variantName, "bool"));
-String[] arrayParam = ParameterUtils.getCustomParameterForVariant(entityName, variantName, "array").split(",");
-
-// Example usage
-if (boolParam) {
-    BaseLogger.log(BaseLogLevel.INFO, "The Boolean in the Custom Parameter of this Variant is true!");
-}
-BaseLogger.log(BaseLogLevel.INFO, "Integer value: " + intParam);
-BaseLogger.log(BaseLogLevel.INFO, "Array values: " + Arrays.toString(arrayParam));
-```
-
-</details>
 
 ### Key Points
 * **Modular Configuration:** Custom parameters allow modular and reusable configurations for your entity variants.
