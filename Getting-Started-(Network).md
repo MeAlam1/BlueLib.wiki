@@ -13,7 +13,7 @@ To begin using the networking system, you'll need to create a class that impleme
 Here's an example of a basic setup:
 
 ```java
-public class NetworkRegistry implements PacketProvider.C2SPacketProvider, PacketProvider.S2CPacketProvider {
+public class NetworkRegistries implements PacketProvider.C2SPacketProvider, PacketProvider.S2CPacketProvider {
 
     @Override
     public List<PacketRegisterInfo<?>> getC2SPacketInfoList() {
@@ -52,9 +52,9 @@ In this example:
 Once you’ve defined your packet lists, you’ll need to register your packet provider during mod initialization. This is typically done in the constructor of your mod class:
 
 ```java
-var networkRegistry = new yourNetworkRegistry(); 
-software.bluelib.api.net.NetworkRegistry.registerC2SPacketProvider(networkRegistry);
-software.bluelib.api.net.NetworkRegistry.registerS2CPacketProvider(networkRegistry);
+var networkRegistry = new NetworkRegistries(); 
+NetworkRegistry.registerC2SPacketProvider(networkRegistry);
+NetworkRegistry.registerS2CPacketProvider(networkRegistry);
 
 ```
 
