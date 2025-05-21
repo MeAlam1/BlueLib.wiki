@@ -53,8 +53,8 @@ Once you’ve defined your packet lists, you’ll need to register your packet p
 
 ```java
 var networkRegistry = new NetworkRegistry(); 
-NetworkRegistry.registerC2SPacketProvider(networkRegistry);
-NetworkRegistry.registerS2CPacketProvider(networkRegistry);
+software.bluelib.api.net.NetworkRegistry.registerC2SPacketProvider(networkRegistry);
+software.bluelib.api.net.NetworkRegistry.registerS2CPacketProvider(networkRegistry);
 
 ```
 
