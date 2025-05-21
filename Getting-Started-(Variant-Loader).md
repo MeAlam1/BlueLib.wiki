@@ -15,61 +15,26 @@ The Variant Loader allows you to register entity textures using a server-side `d
 To begin using the Variant Loader, you need to register your JSON path by looping through all specified paths and loading all entities at once. This approach ensures all textures are preloaded, minimizing the likelihood of encountering missing textures during runtime. Here’s a basic implementation:
 
 ```java
-private static final String BASE_PATH = "variant/entity/";
-private static final List<String> ENTITY_NAMES = Arrays.asList("entityOne", "entityTwo"); // Add more entities as needed
+public class VariantProvider implements IVariantProvider {
 
-public static void loadEntityVariants(MinecraftServer server) {
-    for (String entityName : ENTITY_NAMES) {
-        String folderPath = BASE_PATH + entityName;
-        ReloadEventHandler.registerEntityVariants(folderPath, server, "<modid>", entityName); // Replace <modid> with your mod ID
+    @Override
+    public List<String> getEntityNames() {
+        return List.of("entityOne", "entityTwo");
+    }
+
+    @Override
+    public String getBasePath() {
+        return IVariantProvider.super.getBasePath();
     }
 }
 ```
 
-The `loadEntityVariants(MinecraftServer server)` method should be called whenever a player joins a world.
-
-<details>
-<summary>NeoForge</summary>
+## Registering
+Make sure to register the Provider in the constructor of your mod.
 
 ```java
-private static MinecraftServer server;
-
-@SubscribeEvent
-public static void onServerStart(ServerStartingEvent event) {
-    server = event.getServer();
-    <FileName>.loadEntityVariants(server); // Change <FileName> to the actual filename where loadEntityVariants is located.
-}
+ReloadHandler.setProvider(new VariantProvider());
 ```
-
-</details>
-
-<details>
-<summary>Fabric</summary>
-
-```java
-private static MinecraftServer server;
-
-public static void onServerStart(MinecraftServer server) {
-    server = event.getServer();
-    <FileName>.loadEntityVariants(server); // Change <FileName> to the actual filename where loadEntityVariants is located.
-}
-```
-
-If you're unfamiliar with how to register events in Fabric, refer to the example below; otherwise, you may skip this section.
-
-<details>
-<summary>Registering the ServerStarting Event</summary>
-
-```java
-@Override
-public void onInitialize() {
-    ServerLifecycleEvents.SERVER_STARTING.register(<FileName>::onServerStart); // Change <FileName> to the actual filename where onServerStart is located.
-}
-```
-
-</details>
-
-</details>
 
 ## Example
 
@@ -104,11 +69,7 @@ src/
 ---
 
 ### Key Points
-
-- Modify the `BASE_PATH` and `ENTITY_NAMES` constants as per your mod's requirements.
-- Always replace `<modid>` with your actual mod ID when calling the `registerEntityVariants` method.
-- Replace `<FileName>` with the actual filename where the respective methods are located.
-- Call the `loadEntityVariants` method when a player joins a world to ensure all textures are loaded properly.
+* Use `ReloadHandler.setProvider()`: Call this in your mod constructor or initialization event to register your `VariantProvider` and activate the loader.
 
 By following this guide, you'll be able to effectively register and manage entity textures in your Minecraft mod using the Variant Loader. Happy modding!
 
