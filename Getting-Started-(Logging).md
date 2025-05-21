@@ -22,10 +22,7 @@ If you are developing a mod, avoid the `BlueLib` logging level and the `logBluel
 ## Getting Started
 
 1. **Setting Up Logging**  
-   Enable general logging for BlueLib:
-   ```java
-   BaseLogger.setLoggingEnabled(true);
-   ```
+   You can enable and disable the Logging through the Config that we setup!
 
 2. **Using Log Levels**  
    The `BaseLogLevel` class provides these primary levels:
@@ -35,20 +32,18 @@ If you are developing a mod, avoid the `BlueLib` logging level and the `logBluel
    - `BaseLogLevel.SUCCESS`: Success messages.
    - **Note**: `BaseLogLevel.BlueLib` is for library-specific logs and should generally be avoided for mod operations.
 
+3. **Component-Based Logging**  
+   All messages passed into the logger use `Component` instances, allowing for styled, localized, and translatable text in the logs
+
 ## Example
 
 ```java
-// Enable general logging
-BaseLogger.setLoggingEnabled(true);
-
 // Log an info message
-BaseLogger.log(BaseLogLevel.INFO, "Application started successfully.");
+BaseLogger.log(BaseLogLevel.INFO, Component.literal("Application started successfully."));
 
 // Log an error with an exception
-BaseLogger.log(BaseLogLevel.ERROR, "An error occurred during processing.", new RuntimeException("Sample Exception"));
+BaseLogger.log(BaseLogLevel.ERROR, Component.literal("An error occurred during processing."), new RuntimeException("Sample Exception"));
 ```
-
-> **Note:** To ensure logging is enabled as early as possible, invoke `BaseLogger.setLoggingEnabled(true);` within the constructor of the mod.
 
 ---
 
@@ -56,6 +51,7 @@ BaseLogger.log(BaseLogLevel.ERROR, "An error occurred during processing.", new R
 
 - **Global Control**: Enable or disable logging globally.
 - **Custom Log Levels**: Utilize custom log levels for mod development while reserving `BlueLib` for library-only logs.
+- Component System**: Logging uses Minecraft’s Component system to support translations and styled messages.
 - **Efficient Error Tracking**: Log messages with exceptions for easier troubleshooting.
 
 ---
