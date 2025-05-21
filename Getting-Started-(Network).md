@@ -52,7 +52,7 @@ In this example:
 Once you’ve defined your packet lists, you’ll need to register your packet provider during mod initialization. This is typically done in the constructor of your mod class:
 
 ```java
-var networkRegistry = new NetworkRegistry(); 
+var networkRegistry = new yourNetworkRegistry(); 
 software.bluelib.api.net.NetworkRegistry.registerC2SPacketProvider(networkRegistry);
 software.bluelib.api.net.NetworkRegistry.registerS2CPacketProvider(networkRegistry);
 
