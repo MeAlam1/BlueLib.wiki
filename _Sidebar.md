@@ -28,6 +28,8 @@
 <summary>Network & Packets</summary>
 <ul>
   <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Network)">Getting Started</a></li>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/S2C-(Network)">Server-to-Client</a></li>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/C2S-(Network)">Client-to-Server</a></li>
 </ul>
 </details>
 
