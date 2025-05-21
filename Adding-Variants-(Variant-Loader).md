@@ -50,4 +50,5 @@ Here is an example of how to structure your JSON configuration file:
 For more detailed information on what to put inside the JSON configuration files, refer to [Custom Parameters](https://github.com/MeAlam1/BlueLib/wiki/Custom-Parameters-(Variant-Loader))
 
 For further information and advanced customization options, refer to the official [Discord community](https://discord.gg/WMpmqMbJsH) where you can seek help, share experiences, and learn from other developers.
+
 --- 
