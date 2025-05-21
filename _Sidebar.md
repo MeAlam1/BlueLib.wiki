@@ -25,6 +25,13 @@
 </details>
 
 <details>
+<summary>Network & Packets</summary>
+<ul>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Network)">Getting Started</a></li>
+</ul>
+</details>
+
+<details>
 <summary>Logging</summary>
 <ul>
   <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Getting-Started-(Logging)">Getting Started</a></li>
