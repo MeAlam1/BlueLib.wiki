@@ -33,7 +33,7 @@ public class VariantProvider implements IVariantProvider {
 Make sure to register the Provider in the constructor of your mod.
 
 ```java
-ReloadHandler.setProvider(new VariantProvider());
+ReloadHandler.registerProvider(new VariantProvider());
 ```
 
 ## Example
