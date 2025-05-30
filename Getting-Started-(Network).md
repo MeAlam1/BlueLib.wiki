@@ -52,13 +52,22 @@ In this example:
 Once you’ve defined your packet lists, you’ll need to register your packet provider during mod initialization. This is typically done in the constructor of your mod class:
 
 ```java
-var networkRegistry = new NetworkRegistries(); 
-NetworkRegistry.registerC2SPacketProvider(networkRegistry);
-NetworkRegistry.registerS2CPacketProvider(networkRegistry);
+    public static BlueNetworkRegistry getRegistry() {
+        return new BlueNetworkRegistry();
+    }
 
+    public static void doServerRegistration() {
+        NetworkRegistry.registerC2SPacketProvider(getRegistry());
+    }
+
+    public static void doClientRegistration() {
+        NetworkRegistry.registerS2CPacketProvider(getRegistry());
+    }
 ```
 
 This ensures your packets are registered early and correctly loaded during runtime.
+
+> Make sure to call `doServerRegistration()` in your mods constructor and `doClientRegistration` in your mods Client Sided Constructor.
 
 ---
 
