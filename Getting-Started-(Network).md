@@ -52,8 +52,8 @@ In this example:
 Once you’ve defined your packet lists, you’ll need to register your packet provider during mod initialization. This is typically done in the constructor of your mod class:
 
 ```java
-    public static BlueNetworkRegistry getRegistry() {
-        return new BlueNetworkRegistry();
+    public static YourNetworkRegistry getRegistry() {
+        return new YourNetworkRegistry();
     }
 
     public static void doServerRegistration() {
