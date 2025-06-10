@@ -34,7 +34,7 @@
 </ul>
 </details>
 
-<a href="https://github.com/MeAlam1/BlueLib/wiki/Data-Driven(Brewing-Stand)">Data Driven Brewing Stand Recipe's</a>
+<a href="https://github.com/MeAlam1/BlueLib/wiki/Data-Driven-(Brewing-Stand)">Data Driven Brewing Stand Recipe's</a>
 
 <details>
 <summary>Logging</summary>
