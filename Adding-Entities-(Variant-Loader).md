@@ -34,7 +34,7 @@ To successfully add a new entity to the Variant Loader, you need to implement th
 Here’s an example of how to implement an entity class named EntityOne:
 
 ```java
-public class EntityOne extends PathfinderMob implements IVariantEntity {
+public class EntityOne extends PathfinderMob implements IVariantEntity<EntityOne> {
 
     public final String entityName = "entityOne";
 
@@ -42,12 +42,9 @@ public class EntityOne extends PathfinderMob implements IVariantEntity {
         super(pEntityType, pLevel);
     }
 
-    public void setVariantName(String pVariantName) {
-        ((IVariantAccessor) this).setEntityVariantName(pVariantName);
-    }
-
-    public String getVariantName() {
-        return ((IVariantAccessor) this).getEntityVariantName();
+    @Override
+    public EntityOne getEntity() {
+        return this;
     }
 }
 ```
