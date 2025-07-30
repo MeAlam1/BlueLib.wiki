@@ -34,8 +34,10 @@
 </ul>
 </details>
 
-<a href="https://github.com/MeAlam1/BlueLib/wiki/Data-Driven-(Brewing-Stand)">Data Driven Brewing Stand Recipe's</a>
-<a href="https://github.com/MeAlam1/BlueLib/wiki/version-warning">Version Snapshot/Alpha Warning!</a>
+<ul>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Data-Driven-(Brewing-Stand)">Data Driven Brewing Stand Recipe's</a></li>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/version-warning">Version Snapshot/Alpha Warning!</a></li>
+</ul>
 
 <details>
 <summary>Logging</summary>
