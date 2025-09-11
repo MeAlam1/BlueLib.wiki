@@ -17,7 +17,7 @@
 <details>
 <summary>Data Pipeline</summary>
 <ul>
-  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Default-Caches">↓ Integrated BlueLib Files ↓</a></li>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Data-Pipeline">↓ Integrated BlueLib Files ↓</a></li>
   <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Cache">Cache</a></li>
   <li><a href="https://github.com/MeAlam1/BlueLib/wiki/CODEC">CODEC</a></li>
   <li><a href="https://github.com/MeAlam1/BlueLib/wiki/DataComponentType">DataComponentType</a></li>
