@@ -15,6 +15,17 @@
 </details>
 
 <details>
+<summary>Json Deserializing, Caching, CODEC, DataComponentType</summary>
+<ul>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Default-Caches">↓ Integrated BlueLib Files ↓</a></li>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Cache">Cache</a></li>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/CODEC">CODEC</a></li>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/DataComponentType">DataComponentType</a></li>
+  <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Json-Deserializing">Deserializing</a></li>
+</ul>
+</details>
+
+<details>
 <summary>Events</summary>
 <ul>
   <li><a href="https://github.com/MeAlam1/BlueLib/wiki/AllVariantsLoadedEvent">All Variants Loaded</a></li>
