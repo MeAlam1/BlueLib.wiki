@@ -85,7 +85,7 @@ public class EntityOne extends PathfinderMob implements IVariantEntity<EntityOne
 ### After creating the entity class, you also need to return the texture path in the model or renderer class.
 
 <details>
-<summary>Geckolib/Custom Loader</summary>
+<summary>Geckolib/Integrated Loader</summary>
 
 ***In the Model Class of your entity.***
 
