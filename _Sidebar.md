@@ -15,7 +15,7 @@
 </details>
 
 <details>
-<summary>Json Deserializing, Caching, CODEC, DataComponentType</summary>
+<summary>Data Pipeline</summary>
 <ul>
   <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Default-Caches">↓ Integrated BlueLib Files ↓</a></li>
   <li><a href="https://github.com/MeAlam1/BlueLib/wiki/Cache">Cache</a></li>
