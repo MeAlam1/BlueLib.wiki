@@ -2,88 +2,100 @@
 
 ## Overview
 
-The Network and Packet System in BlueLib provides a streamlined approach to handling custom packet communication between the client and server. This structure allows mod developers to easily define, register, and manage network packets using simple interfaces and utility classes.
+The Network and Packet System in BlueLib provides a clear and structured way to manage custom packet communication between the client and server. This system allows mod developers to define, register, and handle packets efficiently using straightforward interfaces and utility classes.
+
+With the `PacketProvider` system, packet registration is centralized and simple, ensuring a clean separation between client and server packet logic.
 
 ---
 
-## Step 1: Registering the Networks
+## Step 1: Creating Packet Providers
 
-To begin using the networking system, you'll need to create a class that implements the `PacketProvider.C2SPacketProvider` and `PacketProvider.S2CPacketProvider` interfaces. These interfaces expose methods for registering both **client-to-server** (C2S) and **server-to-client** (S2C) packets.
+The `PacketProvider` is a global interface that supports both client and server packet management. You implement it to define either a client-side or server-side provider, specifying the packets you want to handle:
 
-Here's an example of a basic setup:
+* `getC2SPackets()` – Returns packets that the client sends to the server.
+* `getS2CPackets()` – Returns packets that the server sends to the client.
+
+Here’s an example of a client-side packet provider:
 
 ```java
-public class NetworkRegistries implements PacketProvider.C2SPacketProvider, PacketProvider.S2CPacketProvider {
+@ApiStatus.Internal
+public class ClientNetworkRegistry implements PacketProvider {
 
     @Override
-    public List<PacketRegisterInfo<?>> getC2SPacketInfoList() {
+    public @NotNull List<PacketRegisterInfo<?>> getC2SPackets() {
         List<PacketRegisterInfo<?>> list = new ArrayList<>();
 
-        // Register your Client-to-Server packets here
-        list.add(new PacketRegisterInfo<>(TestPacket.ID, TestPacket::decode, new TestPacketHandler()));
+        // Client-to-Server packets only need ID and decoder
+        list.add(new PacketRegisterInfo<>(TestPacket.ID, TestPacket::decode));
 
         return list;
     }
 
     @Override
-    public List<PacketRegisterInfo<?>> getS2CPacketInfoList() {
+    public @NotNull List<PacketRegisterInfo<?>> getS2CPackets() {
         List<PacketRegisterInfo<?>> list = new ArrayList<>();
 
-        // Register your Server-to-Client packets here
-        list.add(new PacketRegisterInfo<>(TestPacket.ID, TestPacket::decode, new TestPacketHandler()));
+        // Server-to-Client packets also include a handler
+        list.add(new PacketRegisterInfo<>(ExamplePacket.ID, ExamplePacket::decode, ExamplePacketHandler::new));
 
         return list;
     }
 }
 ```
 
-In this example:
+And here is a corresponding server-side provider:
 
-* Each packet is registered using `PacketRegisterInfo`, which includes:
+```java
+@ApiStatus.Internal
+public class ServerNetworkRegistry implements PacketProvider {
 
-  * The **packet ID** (`TestPacket.ID`)
-  * The **decoder** method (`TestPacket::decode`)
-  * The **handler** to execute upon receipt (`TestPacketHandler`)
+    @Override
+    public @NotNull List<PacketRegisterInfo<?>> getC2SPackets() {
+        List<PacketRegisterInfo<?>> list = new ArrayList<>();
+
+        // Server handles client-to-server packets with a handler
+        list.add(new PacketRegisterInfo<>(TestPacket.ID, TestPacket::decode, TestPacketHandler::new));
+
+        return list;
+    }
+
+    @Override
+    public @NotNull List<PacketRegisterInfo<?>> getS2CPackets() {
+        List<PacketRegisterInfo<?>> list = new ArrayList<>();
+
+        // Server-to-client packets only need ID and decoder
+        list.add(new PacketRegisterInfo<>(ExamplePacket.ID, ExamplePacket::decode));
+
+        return list;
+    }
+}
+```
 
 ---
 
 ## Step 2: Registering the Packet Provider
 
-Once you’ve defined your packet lists, you’ll need to register your packet provider during mod initialization. This is typically done in the constructor of your mod class:
+Once your packet providers are defined, you need to **register them globally** using `NetworkRegistry.registerPacketProvider`:
 
+Server or Global Constructor of the Mod:
 ```java
-    public static YourNetworkRegistry getRegistry() {
-        return new YourNetworkRegistry();
-    }
+NetworkRegistry.registerPacketProvider(new ServerNetworkRegistry());
 
-    public static void doServerRegistration() {
-        NetworkRegistry.registerC2SPacketProvider(getRegistry());
-    }
-
-    public static void doClientRegistration() {
-        NetworkRegistry.registerS2CPacketProvider(getRegistry());
-    }
 ```
 
-This ensures your packets are registered early and correctly loaded during runtime.
+Client Constructor of the Mod:
+```java
+NetworkRegistry.registerPacketProvider(new ClientNetworkRegistry());
+```
 
-> Make sure to call `doServerRegistration()` in your mods constructor and `doClientRegistration` in your mods Client Sided Constructor.
-
----
-
-## Key Points
-
-* **Separation of Concerns**: C2S and S2C packets are clearly separated, making packet direction easy to manage.
-* **Centralized Registration**: All packets are registered in a single provider class, promoting clean and maintainable code.
-* **Simple Integration**: Just register your provider during mod initialization, and the system handles the rest.
+> This ensures that all packet definitions are loaded early and are correctly mapped during runtime.
 
 ---
 
 ## What’s Next?
 
-Now that your packets are registered, the next step is to define your **packet structures and handlers**. For a detailed breakdown on writing packets and their handlers, refer to the [Client-To-Server](#) or [Server-To-Client](#) page.
+Now that your providers are registered, you can define **packet structures and handlers** to manage the data flowing between client and server. Check the [Client-To-Server](https://github.com/MeAlam1/BlueLib/wiki/C2S-(Network)) or [Server-To-Client](https://github.com/MeAlam1/BlueLib/wiki/S2C-(Network)) sections for detailed examples of creating and decoding packets, as well as writing handlers.
 
 ---
 
-This setup lays the foundation for robust network communication in your mod using BlueLib’s powerful packet system. For questions, examples, and community support, join the official [Discord server](https://discord.gg/WMpmqMbJsH).
-
+This setup provides a robust foundation for network communication in your mod using BlueLib’s updated packet system. For additional support, examples, and community discussion, join the official [Discord server](https://discord.gg/WMpmqMbJs).
